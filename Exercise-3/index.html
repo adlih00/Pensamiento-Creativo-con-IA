@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    body {
+        background-image: url('https://img.freepik.com/vector-gratis/fondo-futurista-degradado_23-2149117231.jpg?semt=ais_hybrid&w=740&q=80')
+    }
+
+    h1 {
+        color: rgb(79, 237, 36);
+        text-align: center;
+    }
+    p {
+        color: rgb(79, 237, 36);
+    }
+
+    figure.col-lg-5 {
+        text-align: center;
+    }
+        div.container {
+        background-color: rgba(250, 217, 255, 0.8);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        text-align: center;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        padding: 20px;
+    }
+
+    button {
+        background-color: rgb(221, 188, 227);
+        color: rgb(83, 12, 94);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+
+    div.col-lg-4 {
+        background-color: rgba(250, 217, 255, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid rgb(83, 12, 94);
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+
+    div.cons {
+        background-color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid gray;
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+</style>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript Ejercicio #3 </title>
+</head>
+
+<body class="bg-dark text-light">
+
+<body class="bg-dark text-light">
+
+        <header>
+            <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+                <div class="container">
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../Exercise-1/index.html">Excersice 1</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-2/index.html">Excersice 2</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="#">Excersice 3</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-4/index.html">Excersice 4</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-5/index.html">Excersice 5</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-6/index.html">Excersice 6</a>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+    <main class="container ">
+        <section class="row align-items-center justify-content-center" id="main-content">
+            <!-- logo -->
+            <figure class="col-lg-5">
+                <img class="img-fluid rounded" src="./images/cat-programer.webp" width="30%" alt="Gato escribiendo código"
+                    id="miImagenUnica" />
+            </figure>
+            <!-- principal title -->
+            <div class="col-lg-3 ">
+                <h1 id="title">reduce()</h1>
+            </div>
+            <!-- sesion description -->
+            <div class="col-lg-4"> 
+                <b>reduce() </b> <br> </br>
+                <i class="text-start">
+                     El método reduce() ejecuta una función reductora sobre cada elemento de un array, 
+                     devolviendo como resultado un único valor.
+                     La función reductora recibe cuatro argumentos:
+                     <br>●    Acumulador (acc)   </br>
+                     <br>●   Valor Actual (cur)   </br>
+                     <br>●    Índice Actual (idx)   </br>
+                     <br>●   Array (src)    </br>
+                     El valor devuelto de la función reductora se asigna al acumulador, cuyo valor se recuerda 
+                     en cada iteración de la matriz y, en última instancia, se convierte en el valor final, 
+                     único y resultante.
+                </i>
+                <ul class="text-start">
+                    <b> Exercise #3 (sugerencia reduce()).</b>
+                    <br>● Write a program to compute the sum and product (multiplication) 
+                          of an array of numbers. </br>
+                    <br>● Print out the sum and the product.</br>
+                    <br>  Example: Given an array [1, 2, 3, 4]  </br>
+                    <br>  The sum is 10. The product is 24. </br>
+                    <br>  </br>
+
+                    <b>Ejersicio #3 (sugerencia reduce())</b>
+                    <br> ● Escribe un programa para calcular la suma y el producto (multiplicación) 
+                           de un array de números. </br>
+                    <br> ● Imprime la suma y el producto. </br>
+                    <br>   Ejemplo: Dado el arreglo [1, 2, 4, 5] </br>
+                    <br>   La suma es 10. El producto es 24. </br>
+                    <br>  </br>
+                </ul>
+            </div>
+        </section>
+
+        <section id="excersice" class="row">
+            <div id="console" class="cons">
+                <button id="run-btn" class="btn-primary" onclick="handleRunClick()">
+                    Run.
+                </button>
+                <li>Respuesta en consola: </li>
+                <div id="result" class="result-box hidden">
+                    <p> Array original: <span id="display">--</span> <br> > </br> </p>
+                    <p> Suma del arreglo: <span id="displaySum">--</span> <br> > </br> </p>
+                    <p> Producto del arreglo: <span id="displayProduct">--</span> <br> > </br> </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container text-center">
+        <p>&copy; 2025 JavaScript Course HEAG.</p>
+    </footer>
+
+    <!-- Main custom JS -->
+    <script src="./script.js"></script>
+</body>

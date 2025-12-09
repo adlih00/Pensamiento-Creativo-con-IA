@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+  body {
+    background-image: url('https://img.freepik.com/vector-gratis/fondo-futurista-degradado_23-2149117231.jpg?semt=ais_hybrid&w=740&q=80')
+  }
+
+  h1 {
+    color: rgb(79, 237, 36);
+    text-align: center;
+  }
+
+  p {
+    color: rgb(79, 237, 36);
+  }
+
+  figure.col-lg-5 {
+    text-align: center;
+  }
+      div.container {
+        background-color: rgba(250, 217, 255, 0.8);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        text-align: center;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        padding: 20px;
+    }
+
+    button {
+        background-color: rgb(221, 188, 227);
+        color: rgb(83, 12, 94);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+
+  div.col-lg-4 {
+    background-color: rgba(250, 217, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 auto;
+    border: 2px solid rgb(83, 12, 94);
+    width: 50%;
+    margin-top: 50px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+    text-align: center;
+  }
+
+  div.cons {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 auto;
+    border: 2px solid gray;
+    width: 50%;
+    margin-top: 50px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+    text-align: center;
+  }
+</style>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JavaScript Ejercicio #1 </title>
+</head>
+
+<body class="bg-dark text-light">
+
+  <header>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+      <div class="container">
+        <button class="nav-item">
+          <a class="nav-link active" href="../index.html">Home</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link active" href="#">Excersice 1</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link" href="../Exercise-2/index.html">Excersice 2</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link" href="../Exercise-3/index.html">Excersice 3</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link" href="../Exercise-4/index.html">Excersice 4</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link" href="../Exercise-5/index.html">Excersice 5</a>
+        </button>
+        <button class="nav-item">
+          <a class="nav-link" href="../Exercise-6/index.html">Excersice 6</a>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container ">
+    <section class="row align-items-center justify-content-center" id="main-content">
+      <!-- logo -->
+      <figure class="col-lg-5">
+        <img class="img-fluid rounded" src="./images/cat.jpg" width="30%" alt="DGatito escribiendo código"
+          id="miImagenUnica" />
+      </figure>
+      <!-- principal title -->
+      <div class="col-lg-3 ">
+        <h1 id="title">join()</h1>
+      </div>
+      <!-- sesion description -->
+      <div class="col-lg-4">
+        <b>join() </b> <br> </br>
+        <i class="text-start">
+          El método join() en JavaScript une todos los elementos de un array en una sola cadena de texto,
+          usando un separador que tú especificas (o una coma por defecto si no pones nada).
+        </i>
+        <ul class="text-start">
+          <li>Exercise #1 (sugerencia: join()).</li>
+          <br>Copy the code below into your workspace: </br>
+          <br>let arr = ["This", "is", "a", "sentence."];</br>
+          <br>function printOutString().{ </br>
+          <br> // your code here </br>
+          <br> } </br>
+          <br> printOutString(); </br>
+
+
+          <li>Ejersicio #1 (sugerencia: join() )</li>
+          <br>Copia el siguiente codigo en tu workspace: </br>
+          <br>let arr = ["This", "is", "a", "sentence."];</br>
+          <br>function printOutString().{ </br>
+          <br> // Aqui va tu codigo </br>
+          <br> } </br>
+          <br> printOutString(); </br>
+        </ul>
+      </div>
+    </section>
+
+    <section id="excersice" class="row">
+      <div id="console" class="cons">
+        <button id="run-btn" class="btn-primary" onclick="handleRunClick()">
+          Run.
+        </button>
+        <li>Respuesta en consola: </li>
+        <div id="result" class="result-box hidden">
+          <p> : <span id="display">--</span> <br> > </br> </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container text-center">
+    <p>&copy; 2025 JavaScript Course HEAG.</p>
+  </footer>
+
+  <!-- Main custom JS -->
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    body {
+        background-image: url('https://img.freepik.com/vector-gratis/fondo-futurista-degradado_23-2149117231.jpg?semt=ais_hybrid&w=740&q=80')
+    }
+
+    h1 {
+        color: rgb(79, 237, 36);
+        text-align: center;
+    }
+
+    p {
+        color: rgb(79, 237, 36);
+    }
+
+    figure.col-lg-5 {
+        text-align: center;
+    }
+        div.container {
+        background-color: rgba(250, 217, 255, 0.8);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        text-align: center;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        padding: 20px;
+    }
+
+    button {
+        background-color: rgb(221, 188, 227);
+        color: rgb(83, 12, 94);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+    div.col-lg-4 {
+        background-color: rgba(250, 217, 255, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid rgb(83, 12, 94);
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+
+    div.cons {
+        background-color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid gray;
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+</style>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript Ejercicio #5 </title>
+</head>
+
+<body class="bg-dark text-light">
+
+    <body class="bg-dark text-light">
+
+        <header>
+            <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+                <div class="container">
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../Exercise-1/index.html">Excersice 1</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-2/index.html">Excersice 2</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-3/index.html">Excersice 3</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-4/index.html">Excersice 4</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="#">Excersice 5</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-6/index.html">Excersice 6</a>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <main class="container ">
+            <section class="row align-items-center justify-content-center" id="main-content">
+                <!-- logo -->
+                <figure class="col-lg-5">
+                    <img class="img-fluid rounded" src="./images/dog.webp" width="30%"
+                        alt="Perrito rex escribiendo código" id="miImagenUnica" />
+                </figure>
+                <!-- principal title -->
+                <div class="col-lg-3 ">
+                    <h1 id="title"> array [] </h1>
+                </div>
+                <!-- sesion description -->
+                <div class="col-lg-4">
+                    <b> </b> <br> </br>
+                    <i class="text-start">
+                        Un Array (arreglo) en JavaScript es una colección ordenada de valores
+                        (números, textos, objetos, etc.) almacenados en una sola variable, a los
+                        que se accede mediante un índice numérico (empezando en 0).
+                        <br> Se crean con corchetes [] </br>
+                        <br> JavaScript ofrece métodos como push() (añadir al final), </br>
+                        <br> pop() (eliminar del final), </br>
+                        <br> shift() (eliminar del inicio)
+                        <br> splice() (añadir/eliminar en cualquier posición) </br>
+
+                    </i>
+                    <ul class="text-start">
+                        <b> Exercise #5 </b>
+                        <br> 1. Write a command that prints out all of the people in the list. </br>
+                        <br> 2. Write the command to remove "Dani" from the array.</br>
+                        <br> 3. Write the command to remove "Juan" from the array. </br>
+                        <br> 4. Write the command to move "Luis" to the front of the array. </br>
+                        <br> 5. Write the command to add your name to the end of the array. </br>
+                        <br> 6. Using a loop, iterate through this array and after console.log
+                        "Maria", exit from the loop. </br>
+                        <br> 7. Write the command that gives the indexOf where "Maria" is located. </br>
+
+                        <b> Exercise #5 </b>
+                        <br> 1. Escribe el comando que imprime a todas las personas de las lista </br>
+                        <br> 2. Escribe el comando para eliminar a "Dani" del arreglo. </br>
+                        <br> 3. Escribe el comando para eliminar a "Juan" del arreglo. </br>
+                        <br> 4. Escribe el comando para mover a "Luis" al inicio del arreglo. </br>
+                        <br> 5. Escribe el comando para añadir tu nombre al final del arreglo </br>
+                        <br> 6. Usando un bucle, itera a través del arreglo y, después imprime "María", sale del bucle..
+                        </br>
+                        <br> 7. Escribe el comando que da el index de donde Maria esta localizada. </br>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="excersice" class="row">
+                <div id="console" class="cons">
+                    <button id="run-btn" class="btn-primary" onclick="handleRunClick()">
+                        Run.
+                    </button>
+                    <li>Respuesta en consola: </li>
+                    <div id="result" class="result-box hidden">
+                        <p> Arreglo inicial : <span id="array0">--</span> <br> > </br> </p>
+
+                        <p> Elimina a "Dani" : <span id="array2">--</span> <br> > </br> </p>
+                        <p> Elimina a "Juan" : <span id="array3">--</span> <br> > </br> </p>
+                        <p> Mueve a Luis al inicio : <span id="array4">--</span> <br> > </br> </p>
+                        <p> Agrega tu nombre al final : <span id="array5">--</span> <br> > </br> </p>
+                        <p> Encuentra a Maria con su indice : <span id="array6">--</span> <br> > </br> </p>
+                        <p> Arreglo final : <span id="array7">--</span> <br> > </br> </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="container text-center">
+            <p>&copy; 2025 JavaScript Course HEAG.</p>
+        </footer>
+
+        <!-- Main custom JS -->
+        <script src="./script.js"></script>
+    </body>

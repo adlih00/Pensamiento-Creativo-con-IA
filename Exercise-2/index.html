@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    body {
+        background-image: url('https://img.freepik.com/vector-gratis/fondo-futurista-degradado_23-2149117231.jpg?semt=ais_hybrid&w=740&q=80')
+    }
+
+    h1 {
+        color: rgb(79, 237, 36);
+        text-align: center;
+    }
+    p {
+        color: rgb(79, 237, 36);
+    }
+
+    figure.col-lg-5 {
+        text-align: center;
+    }
+        div.container {
+        background-color: rgba(250, 217, 255, 0.8);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        text-align: center;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        padding: 20px;
+    }
+
+    button {
+        background-color: rgb(221, 188, 227);
+        color: rgb(83, 12, 94);
+        border-radius: 10px;
+        border: 2px solid rgb(83, 12, 94);
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+
+    div.col-lg-4 {
+        background-color: rgba(250, 217, 255, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid rgb(83, 12, 94);
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+
+    div.cons {
+        background-color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 0 auto;
+        border: 2px solid gray;
+        width: 50%;
+        margin-top: 50px;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+        text-align: center;
+    }
+</style>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript Ejercicio #2 </title>
+</head>
+
+<body class="bg-dark text-light">
+
+<body class="bg-dark text-light">
+
+        <header>
+            <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+                <div class="container">
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link active" href="../Exercise-1/index.html">Excersice 1</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="#">Excersice 2</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-3/index.html">Excersice 3</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-4/index.html">Excersice 4</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-5/index.html">Excersice 5</a>
+                    </button>
+                    <button class="nav-item">
+                        <a class="nav-link" href="../Exercise-6/index.html">Excersice 6</a>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+    <main class="container ">
+        <section class="row align-items-center justify-content-center" id="main-content">
+            <!-- logo -->
+            <figure class="col-lg-5">
+                <img class="img-fluid rounded" src="./images/gatito.webp" width="30%" alt="Gatito escribiendo código"
+                    id="miImagenUnica" />
+            </figure>
+            <!-- principal title -->
+            <div class="col-lg-3 ">
+                <h1 id="title">map()</h1>
+            </div>
+            <!-- sesion description -->
+            <div class="col-lg-4"> 
+                <b>join() </b> <br> </br>
+                <i class="text-start">
+                    El método join() en JavaScript une todos los elementos de un array en una sola cadena de texto,
+                    usando un separador que tú especificas (o una coma por defecto si no pones nada).
+                </i>
+                <ul class="text-start">
+                    <li>Exercise #2 (sugerencia map()).</li>
+                    <br>● Takes in an array of numbers. </br>
+                    <br>● Doubles the value of each number in the array.</br>
+                    <br>● Prints out the new updated array. </br>
+                    <br>Example: Given an array [1, 2, 4, 5]. The output should be [2, 4, 8, 10] </br>
+                    <br>  </br>
+
+                    <li>Ejersicio #2 (sugerencia: map() )</li>
+                    <br> ● Toma un array de numeros. </br>
+                    <br> ● Dobla el valor de cada numero en el array</br>
+                    <br> ● Imprime el nuevo array </br>
+                    <br> Ejemplo: Dado el array [1, 2, 4, 5]. La salida deberia ser [2, 4, 8, 10]</br>
+                    <br>  </br>
+                </ul>
+            </div>
+        </section>
+
+        <section id="excersice" class="row">
+            <div id="console" class="cons">
+                <button id="run-btn" class="btn-primary" onclick="handleRunClick()">
+                    Run.
+                </button>
+                <li>Respuesta en consola: </li>
+                <div id="result" class="result-box hidden">
+                    <p> Array original: <span id="display">--</span> <br> > </br> </p>
+                    <p> Array Doble Clasico: <span id="displayClasic">--</span> <br> > </br> </p>
+                    <p> Array Doble Arrow: <span id="displayArrow">--</span> <br> > </br> </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container text-center">
+        <p>&copy; 2025 JavaScript Course HEAG.</p>
+    </footer>
+
+    <!-- Main custom JS -->
+    <script src="./script.js"></script>
+</body>
